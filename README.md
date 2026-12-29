@@ -2,6 +2,8 @@
 
 Nabouw van [benbuildssolutionscom](https://github.com/BBsSolutions-Hosting-FreemiumApps/benbuildssolutionscom) (live op benbuildssolutions.com), gemaakt op 22 december 2026.
 
+![Preview](preview.png)
+
 - **Deze versie:** https://bbss-muse-01.bbss.pro/ (Cloudflare Pages-project `bbss-muse-01`)
 - **Origineel blijft ongemoeid** op benbuildssolutions.com; deze kopie staat op `noindex` en de canonical wijst naar het origineel, zodat Google geen dubbele site ziet.
 - **Inhoud:** één `index.html` (alles inline: CSS, JS, lettertypen) + `voorbeeld-animatie.mp4` ernaast, relatief geladen.
